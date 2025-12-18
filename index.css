@@ -1,0 +1,48 @@
+body {
+  background-color: #f8f9fa;
+  scroll-behavior: smooth;
+}
+
+/* Hero Banner */
+.hero {
+  height: 100vh;
+  background-image: url("https://i.ibb.co/xg5YPLv/angkorbg.webp");
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: brightness(0.6);
+}
+
+/* Animations */
+.animate-slide {
+  animation: slideDown 1.2s ease-in-out;
+}
+
+.animate-fade {
+  animation: fade 1.4s ease-out;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0px); opacity: 1; }
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Card Scroll Animation */
+.card-animate {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s;
+}
+
+.card-show {
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+.section-title {
+  animation: fade 2s ease-out;
+}
